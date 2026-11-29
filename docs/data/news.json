@@ -1,6 +1,16 @@
 {
- "updatedAt": 1795897078225,
+ "updatedAt": 1795915447553,
  "news": [
+  {
+   "id": 40998,
+   "title": "El Falcon 9 se prepara para lanzar el Cygnus XL a la ISS en la misión CRS NG-25",
+   "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/49434950-EE62-4A33-9000-F8EB7398F185.jpeg",
+   "site": "NASASpaceflight",
+   "summary": "El 29 de noviembre, un cohete Falcon 9 de SpaceX pondrá en órbita la nave de carga Cygnus XL de Northrop Grumman…\nLa entrada «El Falcon 9 se prepara para lanzar el Cygnus XL a la ISS en la misión CRS NG-25» se publicó por primera vez en NASASpaceFlight.com.",
+   "publishedAt": "2026-11-28T21:44:33Z",
+   "eu": false
+  },
   {
    "id": 40996,
    "title": "Cobertura en directo: la NASA y SpaceX lanzarán la nave espacial Cygnus de Northrop Grumman hacia la Estación Espacial Internacional",
@@ -210,16 +220,6 @@
    "summary": "La misión es la tercera de una serie de vuelos de la Fuerza Espacial de EE. UU. con la designación «TH» en los documentos públicos. El despegue desde la plataforma 4E de la Base de la Fuerza Espacial de Vandenberg está programado para una ventana de lanzamiento que comienza a las 7:55 a. m. PST (10:55 a. m. EST / 15:55 UTC).",
    "publishedAt": "2026-11-23T22:21:32Z",
    "eu": false
-  },
-  {
-   "id": 40948,
-   "title": "Cobertura en directo: Arianespace lanzará los satélites de Amazon Leo en plena escasez de cohetes",
-   "url": "https://spaceflightnow.com/2026/11/23/live-coverage-arianespaces-launches-amazon-leo-sats-amid-rocket-crunch/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261122_LE-04_fairing.jpeg",
-   "site": "Spaceflight Now",
-   "summary": "La misión Leo Europe 4 será el cuarto vuelo de los satélites Amazon Leo a bordo de un cohete Ariane 6 y el decimosexto lanzamiento de la constelación. El despegue desde el Puerto Espacial Europeo, en la Guayana Francesa, está previsto durante una ventana que se abre a las 8:09 h, hora de Kourou (6:09 h EST / 11:09 UTC).",
-   "publishedAt": "2026-11-23T22:14:49Z",
-   "eu": true
   }
  ]
 }
