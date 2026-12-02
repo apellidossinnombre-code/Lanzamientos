@@ -1,6 +1,36 @@
 {
- "updatedAt": 1796105271722,
+ "updatedAt": 1796177242417,
  "news": [
+  {
+   "id": 41019,
+   "title": "La NASA pone en marcha un modelo básico para apoyar la investigación médica",
+   "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ai-for-science/iss-7.jpeg",
+   "site": "NASA",
+   "summary": "Científicos de la NASA han creado BridgeRNA, un modelo de aprendizaje automático de código abierto entrenado con datos biológicos, lo que abre la puerta a estudios que podrían mejorar los resultados sanitarios tanto en el espacio como en la Tierra.",
+   "publishedAt": "2026-12-01T20:00:48Z",
+   "eu": false
+  },
+  {
+   "id": 41015,
+   "title": "Isar Aerospace, con sede en Alemania, anuncia sus planes para un cohete reutilizable de gran capacidad de carga",
+   "url": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261130-Spectrum-Super-Heavy.png",
+   "site": "Spaceflight Now",
+   "summary": "El lanzador previsto se presentó junto con una serie de inversiones en infraestructuras destinadas a respaldar el aumento de la producción de los cohetes Spectrum de pequeña capacidad de la empresa. ",
+   "publishedAt": "2026-12-01T15:47:48Z",
+   "eu": true
+  },
+  {
+   "id": 41014,
+   "title": "Los plazos de fabricación y pruebas de la Starship V3 apuntan a un ritmo acelerado",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/Ship-39-in-Starfactory-before-rolling-to-Mega-Bay-2-1920x1082-1.jpg",
+   "site": "NASASpaceflight",
+   "summary": "Tras completar ya cuatro vuelos del Starship Versión 3 (V3), la línea de producción de SpaceX en Starbase es…\nLa entrada «Los plazos de construcción y pruebas del Starship V3 apuntan a un ritmo acelerado» se publicó por primera vez en NASASpaceFlight.com.",
+   "publishedAt": "2026-12-01T15:44:49Z",
+   "eu": false
+  },
   {
    "id": 41009,
    "title": "Avance del lanzamiento: el Falcon 9 y los cohetes chinos tienen previsto despegar durante una semana tranquila",
@@ -169,46 +199,6 @@
    "site": "European Spaceflight",
    "summary": "MaiaSpace, filial de ArianeGroup, ha enviado a la Guayana Francesa modelos mecánicos a escala real de la primera y la segunda etapa de su cohete Maia. Las etapas se utilizarán para una serie de pruebas combinadas en el Centro Espacial de Guayana durante el primer semestre de 2027. MaiaSpace anunció el 25 de noviembre que las dos etapas salieron de las instalaciones de la empresa […]\nLa entrada «MaiaSpace envía modelos mecánicos del Maia al lugar de lanzamiento» apareció primero en European Spaceflight.",
    "publishedAt": "2026-11-25T18:51:13Z",
-   "eu": true
-  },
-  {
-   "id": 40969,
-   "title": "Avance del lanzamiento: cohetes rusos, chinos y de SpaceX lanzarán misiones a la estación espacial",
-   "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2025/09/Nov.-3-2023-Falcon-9-Starlink-6-26-Streak-Shot.jpg",
-   "site": "NASASpaceflight",
-   "summary": "Está previsto el lanzamiento de diez cohetes durante la próxima semana, tres de los cuales visitarán dos…\nLa entrada «Avance de lanzamientos: cohetes rusos, chinos y de SpaceX para misiones a la estación espacial» se publicó por primera vez en NASASpaceFlight.com.",
-   "publishedAt": "2026-11-25T01:06:02Z",
-   "eu": false
-  },
-  {
-   "id": 40968,
-   "title": "El primer astronauta paquistaní se dirige a Tiangong",
-   "url": "https://spacepolicyonline.com/news/first-pakistani-astronaut-enroute-to-tiangong/",
-   "image": "https://spacepolicyonline.com/wp-content/uploads/2026/11/shenzhou-24-liftoff-300x135.jpg",
-   "site": "SpacePolicyOnline.com",
-   "summary": "China ha enviado esta tarde, hora del Este, una nueva tripulación a la estación espacial Tiangong. Junto a dos taikonautas chinos se encuentra el primer astronauta de Pakistán, Muhammad Zeeshan Ali. Es la primera vez que China […]",
-   "publishedAt": "2026-11-25T00:58:29Z",
-   "eu": false
-  },
-  {
-   "id": 40965,
-   "title": "Los equipos definen la arquitectura de la misión del SR-1 Freedom de la NASA",
-   "url": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/06/sr-1-freedom-11-6-2026.png",
-   "site": "NASA",
-   "summary": "La NASA ha completado una revisión exhaustiva del «Space Reactor-1 (SR-1) Freedom» y ha definido los elementos clave de la nave espacial, cuyo lanzamiento está previsto para 2028 y que demostrará por primera vez la propulsión eléctrica nuclear en el espacio profundo.   Expertos de toda la agencia, del Departamento de Energía de EE. UU. (DOE) y del sector se reunieron en el Centro de Investigación Glenn de la NASA […]",
-   "publishedAt": "2026-11-24T21:04:32Z",
-   "eu": false
-  },
-  {
-   "id": 40963,
-   "title": "Arianespace completa el décimo vuelo del Ariane 6; el próximo está previsto para el 17 de diciembre",
-   "url": "https://europeanspaceflight.com/arianespace-completes-10th-ariane-6-flight-with-next-expected-on-17-december/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/11/Arianespace-Completes-10th-Ariane-6-Flight-With-Next-Expected-on-17-December.webp",
-   "site": "European Spaceflight",
-   "summary": "Arianespace ha completado con éxito el décimo vuelo de su cohete Ariane 6, poniendo en órbita otros 36 satélites Amazon Leo. Actualmente se prevé que el sexto y probablemente último vuelo del cohete en 2026 tenga lugar el 17 de diciembre. El cohete Ariane 6 despegó del Centro Espacial de Guayana a las 11:14 UTC del 24 de noviembre. […]\nLa entrada «Arianespace completa el décimo vuelo del Ariane 6; el próximo está previsto para el 17 de diciembre» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-11-24T19:55:08Z",
    "eu": true
   }
  ]
