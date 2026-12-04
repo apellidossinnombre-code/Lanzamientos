@@ -1,6 +1,16 @@
 {
- "updatedAt": 1796346805054,
+ "updatedAt": 1796391161418,
  "news": [
+  {
+   "id": 41048,
+   "title": "El cohete Falcon 9 de SpaceX lanzará satélites canadienses de imágenes por radar desde Cabo Cañaveral",
+   "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261203-Chorus.jpg",
+   "site": "Spaceflight Now",
+   "summary": "El despegue del Falcon 9 en la misión MDA Chorus desde la plataforma 40 de la Estación de la Fuerza Espacial de Cabo Cañaveral está previsto para las 7:55 a. m. EST (12:55 UTC), al inicio de una ventana de lanzamiento de 29 minutos. ",
+   "publishedAt": "2026-12-04T01:38:38Z",
+   "eu": false
+  },
   {
    "id": 41045,
    "title": "La Europa Clipper completa su sobrevuelo de la Tierra de camino al sistema de Júpiter",
@@ -129,16 +139,6 @@
    "site": "NASA",
    "summary": "La NASA está enviando más investigaciones científicas, demostraciones tecnológicas y suministros para la tripulación a la Estación Espacial Internacional tras el exitoso lanzamiento de la misión «Northrop Grumman Commercial Resupply Services 25» (CRS-25) de la agencia. La nave espacial Cygnus XL de la empresa, que transporta aproximadamente 11 000 libras de carga al laboratorio orbital, despegó a las 10:47 a. m. EST del domingo […]",
    "publishedAt": "2026-11-29T20:17:39Z",
-   "eu": false
-  },
-  {
-   "id": 40998,
-   "title": "El Falcon 9 se prepara para lanzar el Cygnus XL a la ISS en la misión CRS NG-25",
-   "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/49434950-EE62-4A33-9000-F8EB7398F185.jpeg",
-   "site": "NASASpaceflight",
-   "summary": "El 29 de noviembre, un cohete Falcon 9 de SpaceX pondrá en órbita la nave de carga Cygnus XL de Northrop Grumman…\nLa entrada «El Falcon 9 se prepara para lanzar el Cygnus XL a la ISS en la misión CRS NG-25» se publicó por primera vez en NASASpaceFlight.com.",
-   "publishedAt": "2026-11-28T21:44:33Z",
    "eu": false
   }
  ]
