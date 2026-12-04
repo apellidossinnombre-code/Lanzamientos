@@ -1,6 +1,36 @@
 {
- "updatedAt": 1796257206618,
+ "updatedAt": 1796346805054,
  "news": [
+  {
+   "id": 41045,
+   "title": "La Europa Clipper completa su sobrevuelo de la Tierra de camino al sistema de Júpiter",
+   "url": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_1326.jpeg",
+   "site": "NASASpaceflight",
+   "summary": "La misión planetaria «Europa Clipper» de la NASA, lanzada en octubre de 2024 desde Florida, realizó un sobrevuelo de la Tierra el…\nLa entrada «Europa Clipper completa un sobrevuelo de la Tierra de camino al sistema de Júpiter» apareció primero en NASASpaceFlight.com.",
+   "publishedAt": "2026-12-03T21:01:59Z",
+   "eu": false
+  },
+  {
+   "id": 41042,
+   "title": "La primera fase del proyecto de la NASA sobre motores a reacción híbridos arroja resultados positivos",
+   "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-06242.jpg",
+   "site": "NASA",
+   "summary": "Durante años, la NASA ha colaborado con socios del sector para desarrollar un motor híbrido de avión que funcione de forma más eficiente que los mejores motores actuales de su clase. Ahora, cuando el proyecto se encuentra en su ecuador, la NASA entra en una nueva fase de su iniciativa para llevar esta tecnología al mercado lo antes posible. Cuando se puso en marcha hace aproximadamente cinco años […]",
+   "publishedAt": "2026-12-03T18:00:00Z",
+   "eu": false
+  },
+  {
+   "id": 41038,
+   "title": "La capacidad europea para el lanzamiento de tripulaciones podría requerir una segunda plataforma de lanzamiento para el Ariane 6",
+   "url": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/European-Crew-Launch-Capability-Could-Require-Second-Ariane-6-Launch-Pad.webp",
+   "site": "European Spaceflight",
+   "summary": "El desarrollo de una capacidad europea de transporte de tripulación podría requerir la construcción de una segunda plataforma de lanzamiento del Ariane 6 si en 2031 se selecciona este cohete para llevar a los astronautas del continente a órbita. La Agencia Espacial Europea (ESA) ha estimado provisionalmente que el desarrollo de dicha capacidad podría costar 9.000 millones de euros. La capacidad de transporte de tripulación propuesta […]\nLa entrada «La capacidad europea de lanzamiento de tripulaciones podría requerir una segunda plataforma de lanzamiento para el Ariane 6» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-03T14:01:21Z",
+   "eu": true
+  },
   {
    "id": 41031,
    "title": "Latitude traslada la segunda etapa del Zephyr desde la fábrica hasta el banco de pruebas",
@@ -109,86 +139,6 @@
    "site": "NASASpaceflight",
    "summary": "El 29 de noviembre, un cohete Falcon 9 de SpaceX pondrá en órbita la nave de carga Cygnus XL de Northrop Grumman…\nLa entrada «El Falcon 9 se prepara para lanzar el Cygnus XL a la ISS en la misión CRS NG-25» se publicó por primera vez en NASASpaceFlight.com.",
    "publishedAt": "2026-11-28T21:44:33Z",
-   "eu": false
-  },
-  {
-   "id": 40996,
-   "title": "Cobertura en directo: la NASA y SpaceX lanzarán la nave espacial Cygnus de Northrop Grumman hacia la Estación Espacial Internacional",
-   "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261127_Cygnus_NG-25.jpeg",
-   "site": "Spaceflight Now",
-   "summary": "La misión NG-25 es el vigésimo quinto vuelo de una nave espacial Cygnus a la estación espacial, en el marco del contrato de Servicios Comerciales de Reabastecimiento de la NASA. El despegue desde la plataforma 40 de la Estación de la Fuerza Espacial de Cabo Cañaveral está previsto para el domingo 29 de noviembre a las 10:47 a. m. EST (15:47 UTC).",
-   "publishedAt": "2026-11-28T19:17:04Z",
-   "eu": false
-  },
-  {
-   "id": 40995,
-   "title": "Retransmisión en directo: SpaceX lanzará satélites para la red de datos de la Fuerza Espacial de EE. UU.",
-   "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/04/20260414-Falcon-9-File.jpg",
-   "site": "Spaceflight Now",
-   "summary": "La misión USSF-380 será el séptimo vuelo destinado a esta constelación de satélites de la Fuerza Espacial de EE. UU. El despegue del cohete Falcon 9 desde la Base de la Fuerza Espacial de Vandenberg está previsto durante una ventana de lanzamiento que se abre a las 20:39 h PST / 23:39 h EST del 28 de noviembre (04:39 UTC del 29 de noviembre).",
-   "publishedAt": "2026-11-28T14:05:09Z",
-   "eu": false
-  },
-  {
-   "id": 40997,
-   "title": "El lanzamiento del Electron de Rocket Lab establece un nuevo récord para los cohetes de pequeña capacidad de carga",
-   "url": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261127-Night-Owls-Never-Sleep.jpg",
-   "site": "Spaceflight Now",
-   "summary": "La misión «Night Owls Never Sleep» puso en órbita un satélite con radar de apertura sintética para la empresa japonesa de imágenes terrestres Synspective. El despegue tuvo lugar a las 13:15 h NZDT / 00:15 UTC del 27 de noviembre (19:15 h EST del 26 de noviembre).",
-   "publishedAt": "2026-11-28T10:11:47Z",
-   "eu": false
-  },
-  {
-   "id": 40994,
-   "title": "HyImpulse completa la primera prueba de encendido con el sistema de control de vector de empuje SL1",
-   "url": "https://europeanspaceflight.com/hyimpulse-completes-first-hot-fire-test-with-sl1-thrust-vector-control-system/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/11/HyImpulse-Completes-First-Hot-Fire-Test-with-SL1-Thrust-Vector-Control-System.webp",
-   "site": "European Spaceflight",
-   "summary": "El fabricante alemán de cohetes HyImpulse ha completado la primera prueba de encendido en caliente de su motor híbrido HyPLOX-90, equipado con un sistema de control del vector de empuje, lo que supone un hito en el desarrollo de su vehículo de lanzamiento orbital SL1. HyImpulse anunció el éxito de la prueba en una nota de prensa del 27 de noviembre. En declaraciones a European Spaceflight, la empresa confirmó que la prueba […]\nLa entrada «HyImpulse completa la primera prueba de encendido con el sistema de control vectorial de empuje del SL1» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-11-28T06:00:22Z",
-   "eu": true
-  },
-  {
-   "id": 40991,
-   "title": "El astronauta de Artemis III, Andre Douglas, visita el VAB",
-   "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261117-ph-kls02-0020orig.jpg",
-   "site": "NASA",
-   "summary": "El astronauta de la NASA Andre Douglas, especialista de la misión Artemis III, posa dentro de un prototipo de motor RS-25 durante una visita al Edificio de Ensamblaje de Vehículos del Centro Espacial Kennedy de la NASA, en Florida, el martes 17 de noviembre de 2026. Durante la misión Artemis III, cuatro motores RS-25 propulsarán la etapa central del cohete SLS (Sistema de Lanzamiento Espacial) para enviar la nave Orión […]",
-   "publishedAt": "2026-11-27T15:01:00Z",
-   "eu": false
-  },
-  {
-   "id": 40990,
-   "title": "El cohete Nova Pathfinder de Stoke Space llega a la plataforma SLC-14 antes de su estreno en 2027",
-   "url": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/23529451-6CE1-4D52-97E8-7B3632FF058C.jpeg",
-   "site": "NASASpaceflight",
-   "summary": "El Nova Pathfinder de Stoke Space avanza hacia su lanzamiento inaugural a principios de 2027 tras la llegada…\nLa entrada «El propulsor Nova Pathfinder de Stoke Space llega a la SLC-14 antes de su debut en 2027» se publicó por primera vez en NASASpaceFlight.com.",
-   "publishedAt": "2026-11-27T14:52:40Z",
-   "eu": false
-  },
-  {
-   "id": 40989,
-   "title": "Cientos de trabajadores de ArianeGroup se declaran en huelga en Bremen",
-   "url": "https://europeanspaceflight.com/hundreds-of-arianegroup-workers-strike-in-bremen/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/11/Hundreds-of-ArianeGroup-Workers-Strike-in-Bremen.webp",
-   "site": "European Spaceflight",
-   "summary": "Cerca de 650 empleados de la planta de ArianeGroup en Bremen (Alemania) participaron en una huelga de 24 horas el 24 de noviembre. La planta se encarga de la producción de las etapas superiores del Ariane 6. En un comunicado publicado el 24 de noviembre, el sindicato alemán IG Metall anunció que cerca de 39 000 empleados de 22 plantas repartidas por el norte de Alemania habían participado en […]\nLa entrada «Cientos de trabajadores de ArianeGroup se declaran en huelga en Bremen» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-11-27T14:32:07Z",
-   "eu": true
-  },
-  {
-   "id": 40988,
-   "title": "La misión NG-25 de la NASA pondrá en marcha una investigación pionera sobre cultivos espaciales",
-   "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-   "image": "https://images-assets.nasa.gov/image/jsc2026e415098/jsc2026e415098~large.jpg",
-   "site": "NASA",
-   "summary": "Los experimentos de la NASA, entre los que se incluye un sistema de cultivo espacial pionero en su género, viajarán a la Estación Espacial Internacional a bordo de la 25.ª misión de Servicios de Reabastecimiento Comercial de Northrop Grumman para la agencia. Las investigaciones de la División de Ciencias Biológicas y Físicas de la NASA impulsarán los avances que benefician a la vida en la Tierra y a la exploración futura, ampliando el conocimiento sobre los cultivos espaciales y la salud humana. Innovadores […]",
-   "publishedAt": "2026-11-27T14:22:00Z",
    "eu": false
   }
  ]
