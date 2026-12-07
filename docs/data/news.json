@@ -1,6 +1,16 @@
 {
- "updatedAt": 1796617755375,
+ "updatedAt": 1796659095758,
  "news": [
+  {
+   "id": 41070,
+   "title": "Cobertura en directo: el lanzamiento del Falcon 9 de SpaceX marca el inicio de la renovación de la constelación de Eutelsat, su rival en el sector de Internet por satélite",
+   "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261207_OneWeb-21.jpeg",
+   "site": "Spaceflight Now",
+   "summary": "La misión «OneWeb Launch 21» es la primera de la renovación que la empresa está llevando a cabo de su constelación en órbita terrestre baja. El despegue desde la plataforma 4E de la Base de la Fuerza Espacial de Vandenberg está previsto para las 7:50 h PST (10:50 h EST / 15:50 UTC). ",
+   "publishedAt": "2026-12-07T15:08:07Z",
+   "eu": false
+  },
   {
    "id": 41064,
    "title": "El lanzamiento del demostrador de etapa de cohete reutilizable del DLR se aplaza hasta mayo de 2027",
@@ -119,26 +129,6 @@
    "site": "European Spaceflight",
    "summary": "Portugal sigue adelante con sus planes de construir una base de lanzamiento de 15 millones de euros para la Fuerza Aérea Portuguesa en la isla de Santa María, en las Azores. Los planes han suscitado la oposición de la empresa que está desarrollando un puerto espacial comercial en la isla, la cual ha advertido de que podría verse obligada a abandonar el proyecto si […]\nLa entrada «Portugal sigue adelante con los planes para una segunda base de lanzamiento en Santa María» apareció primero en European Spaceflight.",
    "publishedAt": "2026-12-02T15:39:52Z",
-   "eu": true
-  },
-  {
-   "id": 41019,
-   "title": "La NASA pone en marcha un modelo básico para apoyar la investigación médica",
-   "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ai-for-science/iss-7.jpeg",
-   "site": "NASA",
-   "summary": "Científicos de la NASA han creado BridgeRNA, un modelo de aprendizaje automático de código abierto entrenado con datos biológicos, lo que abre la puerta a estudios que podrían mejorar los resultados sanitarios tanto en el espacio como en la Tierra.",
-   "publishedAt": "2026-12-01T20:00:48Z",
-   "eu": false
-  },
-  {
-   "id": 41015,
-   "title": "Isar Aerospace, con sede en Alemania, anuncia sus planes para un cohete reutilizable de gran capacidad de carga",
-   "url": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261130-Spectrum-Super-Heavy.png",
-   "site": "Spaceflight Now",
-   "summary": "El lanzador previsto se presentó junto con una serie de inversiones en infraestructuras destinadas a respaldar el aumento de la producción de los cohetes Spectrum de pequeña capacidad de la empresa. ",
-   "publishedAt": "2026-12-01T15:47:48Z",
    "eu": true
   }
  ]
