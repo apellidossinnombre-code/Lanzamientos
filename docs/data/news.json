@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796659095758,
+ "updatedAt": 1796705373440,
  "news": [
   {
    "id": 41070,
@@ -109,26 +109,6 @@
    "site": "European Spaceflight",
    "summary": "El desarrollo de una capacidad europea de transporte de tripulación podría requerir la construcción de una segunda plataforma de lanzamiento del Ariane 6 si en 2031 se selecciona este cohete para llevar a los astronautas del continente a órbita. La Agencia Espacial Europea (ESA) ha estimado provisionalmente que el desarrollo de dicha capacidad podría costar 9.000 millones de euros. La capacidad de transporte de tripulación propuesta […]\nLa entrada «La capacidad europea de lanzamiento de tripulaciones podría requerir una segunda plataforma de lanzamiento para el Ariane 6» apareció primero en European Spaceflight.",
    "publishedAt": "2026-12-03T14:01:21Z",
-   "eu": true
-  },
-  {
-   "id": 41031,
-   "title": "Latitude traslada la segunda etapa del Zephyr desde la fábrica hasta el banco de pruebas",
-   "url": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/dd04be5f038188d1393b04857bad4c968fa3c65bb33c31942d808bbc76688369.jpg",
-   "site": "NASASpaceflight",
-   "summary": "La pequeña empresa francesa de lanzamientos Latitude ha trasladado la segunda etapa de su cohete Zephyr desde…\nLa entrada «Latitude traslada la segunda etapa del Zephyr de la fábrica al banco de pruebas» se publicó por primera vez en NASASpaceFlight.com.",
-   "publishedAt": "2026-12-02T21:48:23Z",
-   "eu": false
-  },
-  {
-   "id": 41025,
-   "title": "Portugal sigue adelante con los planes para una segunda base de lanzamiento en Santa María",
-   "url": "https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Portugal-Moves-Ahead-With-Plans-for-Second-Launch-Site-on-Santa-Maria.webp",
-   "site": "European Spaceflight",
-   "summary": "Portugal sigue adelante con sus planes de construir una base de lanzamiento de 15 millones de euros para la Fuerza Aérea Portuguesa en la isla de Santa María, en las Azores. Los planes han suscitado la oposición de la empresa que está desarrollando un puerto espacial comercial en la isla, la cual ha advertido de que podría verse obligada a abandonar el proyecto si […]\nLa entrada «Portugal sigue adelante con los planes para una segunda base de lanzamiento en Santa María» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-12-02T15:39:52Z",
    "eu": true
   }
  ]
