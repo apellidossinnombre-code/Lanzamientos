@@ -1,13 +1,33 @@
 {
- "updatedAt": 1796877245180,
+ "updatedAt": 1796933063224,
  "news": [
+  {
+   "id": 41141,
+   "title": "La ESA adjudica el contrato del «MaiaSpace Launcher Challenge» meses después que otros",
+   "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Awards-MaiaSpace-Launcher-Challenge-Contract-Months-After-Others.webp",
+   "site": "European Spaceflight",
+   "summary": "La Agencia Espacial Europea (ESA) ha firmado un contrato de 173 millones de euros en el marco del «European Launcher Challenge» con MaiaSpace, filial de ArianeGroup. La adjudicación se produce más de tres meses después de que la agencia anunciara los contratos con los tres competidores de la empresa. En una actualización del 10 de diciembre de su anuncio original del 27 de agosto, la ESA confirmó que había firmado el contrato con […]\nLa entrada «La ESA adjudica a MaiaSpace el contrato del Launcher Challenge meses después que a los demás» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-10T15:25:45Z",
+   "eu": true
+  },
+  {
+   "id": 41139,
+   "title": "Dos años después de una experiencia que estuvo a punto de acabar con ella, Relativity Space vuelve con fuerza a la vida",
+   "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LB_-S1-Stage-Mate_00.png",
+   "site": "Arstechnica",
+   "summary": "«La capacidad de lanzamiento sigue siendo el principal obstáculo para impulsar la economía espacial mundial».",
+   "publishedAt": "2026-12-10T15:00:00Z",
+   "eu": false
+  },
   {
    "id": 41134,
    "title": "Cobertura en directo: SpaceX lanzará una carga útil clasificada para la Oficina Nacional de Reconocimiento",
    "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
    "site": "Spaceflight Now",
-   "summary": "En la misión NROL-53, un cohete Falcon 9 de SpaceX pondrá en órbita la carga útil en una órbita retrógrada poco habitual. El despegue desde la plataforma 4E de la Base de la Fuerza Espacial de Vandenberg está previsto durante una ventana de lanzamiento que se abre a las 6:00 a. m. PST (9:00 a. m. EST / 14:00 UTC). ",
+   "summary": "En la misión NROL-53, un cohete Falcon 9 de SpaceX pondrá en órbita la carga útil en una órbita retrógrada poco habitual. El despegue desde la plataforma 4E de la Base de la Fuerza Espacial de Vandenberg está previsto durante una ventana de lanzamiento que se abre a las 6:00 a. m. PST (9:00 a. m. EST / 14:00 UTC).",
    "publishedAt": "2026-12-10T02:03:43Z",
    "eu": false
   },
@@ -100,36 +120,6 @@
    "summary": "Descripción: Los técnicos de la sala limpia limpian e inspeccionan un transceptor de radio UHF Electra-Lite el 6 de diciembre de 2018, durante los preparativos previos al lanzamiento del rover Perseverance de la NASA. Con unas dimensiones aproximadas de 8 por 5,2 por 4,3 pulgadas (20,3 por 13,1 por 10,8 centímetros) y un peso de unas 6,6 libras (3 kilogramos), esta compacta unidad de color dorado es una de las dos radios Electra-Lite […]",
    "publishedAt": "2026-12-08T17:48:26Z",
    "eu": false
-  },
-  {
-   "id": 41100,
-   "title": "Primer plano del agujero de perforación «Nazca» tomado por el Curiosity",
-   "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26809/PIA26809.jpg",
-   "site": "NASA",
-   "summary": "Descripción: El rover «Curiosity» de la NASA captó este primer plano del 49.º agujero que perforó con éxito en el Planeta Rojo. La imagen del agujero y de la roca objetivo, apodada «Nazca», se tomó el 7 de noviembre de 2026, el día marciano número 5.065, o sol, de la misión. La superficie de la roca presenta formaciones cristalinas del tamaño aproximado de copos de avena […]",
-   "publishedAt": "2026-12-08T17:46:49Z",
-   "eu": true
-  },
-  {
-   "id": 41092,
-   "title": "La imagen en infrarrojo cercano del Webb destaca las estrellas más masivas",
-   "url": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg",
-   "site": "NASA",
-   "summary": "La imagen panorámica en infrarrojo cercano del Webb, publicada el 3 de diciembre de 2026, muestra una región de la Nebulosa de Carina que se extiende a lo largo de más de 40 años luz. En su interior, una enorme columna de gas denso y polvo (que se muestra en naranja en el extremo derecho) se está disipando por la fuerza combinada de la radiación ultravioleta y los intensos vientos estelares procedentes de la gran […]",
-   "publishedAt": "2026-12-08T17:39:48Z",
-   "eu": true
-  },
-  {
-   "id": 41088,
-   "title": "ArianeGroup se reúne con un diputado francés que aboga por su nacionalización",
-   "url": "https://europeanspaceflight.com/arianegroup-meets-with-french-lawmaker-pushing-for-its-nationalisation/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ArianeGroup-Meets-With-French-Lawmaker-Pushing-for-its-Nationalisation.webp",
-   "site": "European Spaceflight",
-   "summary": "ArianeGroup ha confirmado que solicitó una reunión con el diputado francés Arnaud Saint-Martin, cuyo partido político, La France Insoumise (LFI), ha propuesto que la empresa pase a estar bajo control estatal. El medio de comunicación francés BFM Business fue el primero en informar sobre la reunión prevista para el 1 de diciembre, señalando que Saint-Martin, responsable del desarrollo de la política espacial de LFI, tenía previsto […]\nLa entrada «ArianeGroup se reúne con el diputado francés que aboga por su nacionalización» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-12-08T15:31:30Z",
-   "eu": true
   }
  ]
 }
