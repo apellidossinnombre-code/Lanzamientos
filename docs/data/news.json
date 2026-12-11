@@ -1,6 +1,26 @@
 {
- "updatedAt": 1796933063224,
+ "updatedAt": 1796983731593,
  "news": [
+  {
+   "id": 41165,
+   "title": "Leonardo aumentará su participación en el fabricante italiano de cohetes Avio del 18 % a casi el 30 %",
+   "url": "https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Leonardo-to-Boost-Stake-in-Italian-Rocket-Builder-Avio-From-18-to-Nearly-30-Percent.webp",
+   "site": "European Spaceflight",
+   "summary": "El gigante italiano del sector aeroespacial y de defensa, Leonardo, ha anunciado sus planes de aumentar su participación en Avio del 18,04 % hasta un máximo del 29,9 %. A pesar de esta medida, la empresa ha expresado su apoyo al interés del operador de satélites finlandés ICEYE por adquirir Avio y ha descartado presentar una oferta rival. En un comunicado del 10 de diciembre, Leonardo confirmó que su […]\nLa entrada «Leonardo aumentará su participación en el fabricante italiano de cohetes Avio del 18 % a casi el 30 %» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-11T06:00:47Z",
+   "eu": true
+  },
+  {
+   "id": 41162,
+   "title": "Amazon se asegura al menos 70 lanzamientos con el cohete Terran R de Relativity, que aún no ha volado",
+   "url": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261210_TerranR_Amazon_Hero_Render.png",
+   "site": "Spaceflight Now",
+   "summary": "Amazon ha solicitado 28 vuelos de los al menos 70 reservados para el gigante tecnológico. Relativity Space comenzará a lanzar los satélites Amazon Leo en sus cohetes Terran R en 2028. ",
+   "publishedAt": "2026-12-11T02:11:23Z",
+   "eu": false
+  },
   {
    "id": 41141,
    "title": "La ESA adjudica el contrato del «MaiaSpace Launcher Challenge» meses después que otros",
@@ -109,16 +129,6 @@
    "site": "NASASpaceflight",
    "summary": "Hay seis lanzamientos orbitales programados para la semana del 7 de diciembre, entre los que destacan tres…\nLa entrada «Avance de lanzamientos: lanzamientos programados del Falcon 9, el CZ-4B y el Electron» se publicó por primera vez en NASASpaceFlight.com.",
    "publishedAt": "2026-12-08T19:55:38Z",
-   "eu": false
-  },
-  {
-   "id": 41098,
-   "title": "Los técnicos preparan la radio Electra-Lite para el «Perseverance» de la NASA",
-   "url": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26820/PIA26820.jpg",
-   "site": "NASA",
-   "summary": "Descripción: Los técnicos de la sala limpia limpian e inspeccionan un transceptor de radio UHF Electra-Lite el 6 de diciembre de 2018, durante los preparativos previos al lanzamiento del rover Perseverance de la NASA. Con unas dimensiones aproximadas de 8 por 5,2 por 4,3 pulgadas (20,3 por 13,1 por 10,8 centímetros) y un peso de unas 6,6 libras (3 kilogramos), esta compacta unidad de color dorado es una de las dos radios Electra-Lite […]",
-   "publishedAt": "2026-12-08T17:48:26Z",
    "eu": false
   }
  ]
