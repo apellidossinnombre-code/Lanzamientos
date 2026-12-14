@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797203252176,
+ "updatedAt": 1797244836424,
  "launches": [
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -75,6 +75,10 @@
      "title": "Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace"
     },
     {
+     "url": "https://www.youtube.com/watch?v=bb47_l6WIGs",
+     "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)"
+    },
+    {
      "url": "https://www.youtube.com/watch?v=AD0MyjLVnMw",
      "title": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace"
     }
@@ -100,8 +104,8 @@
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
    "name": "Vega-C | IRIDE 1",
-   "date": "2026-12-23T00:00:00Z",
-   "status": "TBD",
+   "date": "2026-12-23T09:44:00Z",
+   "status": "TBC",
    "vehicle": "Vega-C",
    "provider": "Avio S.p.A",
    "providerCountry": "ITA",
@@ -113,7 +117,7 @@
    "location": "Guiana Space Centre, French Guiana",
    "webcastLive": false,
    "boosters": [],
-   "windowEnd": "2026-12-23T00:00:00Z",
+   "windowEnd": "2026-12-23T09:44:00Z",
    "timeline": [],
    "rocket": {
     "family": "Vega",
