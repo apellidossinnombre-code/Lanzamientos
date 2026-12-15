@@ -1,6 +1,56 @@
 {
- "updatedAt": 1797244838297,
+ "updatedAt": 1797321380258,
  "news": [
+  {
+   "id": 41441,
+   "title": "El vuelo inaugural del prototipo de cohete reutilizable «Callisto» se aplaza hasta 2028",
+   "url": "https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Inaugural-Flight-of-Callisto-Reusable-Rocket-Demonstrator-Slips-to-2028.webp",
+   "site": "European Spaceflight",
+   "summary": "La Agencia Japonesa de Exploración Aeroespacial (JAXA) ha revelado que está colaborando con sus homólogos franceses y alemanes para aplazar la prueba de vuelo inaugural del demostrador de cohete reutilizable «Callisto» hasta el segundo trimestre de 2028. En una presentación realizada el 26 de noviembre ante la Subcomisión de Desarrollo y Aprovechamiento Espacial de Japón, la JAXA reveló que los trabajos de desarrollo adicionales […]\nLa entrada «El vuelo inaugural del prototipo de cohete reutilizable Callisto se aplaza hasta 2028» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-15T06:00:49Z",
+   "eu": true
+  },
+  {
+   "id": 41437,
+   "title": "Avance de los lanzamientos: misiones de SatNet, Starlink y Amazon Leo programadas durante una semana repleta de lanzamientos",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2025/05/julia-streak-2.jpeg",
+   "site": "NASASpaceflight",
+   "summary": "Hay programados diez lanzamientos orbitales y un lanzamiento suborbital para la semana del 14 de diciembre,…\nLa entrada «Avance de lanzamientos: misiones de SatNet, Starlink y Amazon Leo programadas durante una ajetreada semana de lanzamientos» se publicó por primera vez en NASASpaceFlight.com.",
+   "publishedAt": "2026-12-14T22:58:33Z",
+   "eu": false
+  },
+  {
+   "id": 41436,
+   "title": "La NASA invita a los medios de comunicación al lanzamiento del Starliner de Boeing",
+   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/starliner-media-accreditation-advisory-dec-12.jpg",
+   "site": "NASA",
+   "summary": "Ya está abierta la acreditación de prensa para el lanzamiento de la misión «Boeing Starliner-1» de la NASA con destino a la Estación Espacial Internacional. La NASA y Boeing se están preparando para lanzar una nave espacial CST-100 Starliner sin tripulación ya en enero de 2027, en el marco de una misión de ingeniería denominada Starliner-1. La misión evaluará el rendimiento técnico del sistema y servirá de base para los rediseños previstos de la nave espacial que sean necesarios […]",
+   "publishedAt": "2026-12-14T21:57:22Z",
+   "eu": false
+  },
+  {
+   "id": 41435,
+   "title": "SpaceX fija el próximo vuelo de la Starship para el domingo, con algunos ajustes para recuperar el propulsor",
+   "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305018954.jpg",
+   "site": "Arstechnica",
+   "summary": "«El propulsor está diseñado para aterrizar con residuos mínimos».",
+   "publishedAt": "2026-12-14T21:28:02Z",
+   "eu": false
+  },
+  {
+   "id": 41429,
+   "title": "Italia y la NASA formalizan un acuerdo para construir y lanzar un hábitat lunar",
+   "url": "https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italy-and-NASA-Formalise-Agreement-to-Build-and-Launch-Lunar-Habitat.webp",
+   "site": "European Spaceflight",
+   "summary": "La Agencia Espacial Italiana (ASI) y la NASA han formalizado un acuerdo por el que Italia desarrollará un hábitat lunar para la base que la agencia espacial estadounidense tiene previsto construir en la superficie de la Luna. Firmado el 8 de diciembre en la Embajada de Italia en Washington, el acuerdo formaliza una declaración de intenciones firmada en marzo, apenas unos días después de […]\nLa entrada «Italia y la NASA formalizan un acuerdo para construir y lanzar un hábitat lunar» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-14T11:57:58Z",
+   "eu": true
+  },
   {
    "id": 41428,
    "title": "La UE se prepara para adjudicar a Arianespace un contrato de 22 lanzamientos para el IRIS2",
@@ -119,36 +169,6 @@
    "site": "Spaceflight Now",
    "summary": "En la misión NROL-53, un cohete Falcon 9 de SpaceX pondrá en órbita la carga útil en una órbita retrógrada poco habitual. El despegue desde la plataforma 4E de la Base de la Fuerza Espacial de Vandenberg está previsto durante una ventana de lanzamiento que se abre a las 6:00 a. m. PST (9:00 a. m. EST / 14:00 UTC).",
    "publishedAt": "2026-12-10T02:03:43Z",
-   "eu": false
-  },
-  {
-   "id": 41129,
-   "title": "El catastrófico fracaso de New Glenn parece haber transformado a Blue Origin",
-   "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0c66dd11-7311-4fe6-a5cb-e8162e45c945.jpeg",
-   "site": "Arstechnica",
-   "summary": "¿Se ha despertado por fin el gigante dormido de la industria espacial estadounidense?",
-   "publishedAt": "2026-12-09T19:50:20Z",
-   "eu": false
-  },
-  {
-   "id": 41128,
-   "title": "La NASA invita a los medios de comunicación a la prueba de llenado de combustible de la configuración «Short Stack» de Artemis III",
-   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/shortstack.jpg",
-   "site": "NASA",
-   "summary": "Ya está abierta la acreditación de prensa para las actividades relacionadas con la prueba de repostaje del «short stack» de la misión Artemis III de la NASA, que tendrá lugar en el Centro Espacial Kennedy de la agencia, en Florida. Se trata del segundo cohete SLS (Sistema de Lanzamiento Espacial) que la NASA enviará a la plataforma de lanzamiento este año, tras el éxito de la misión Artemis II en abril. El «short stack» está formado por el núcleo […]",
-   "publishedAt": "2026-12-09T19:47:42Z",
-   "eu": false
-  },
-  {
-   "id": 41121,
-   "title": "La sonda «Europa Clipper» de la NASA capta imágenes de la Tierra en infrarrojos durante su sobrevuelo",
-   "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26821/PIA26821.png",
-   "site": "NASA",
-   "summary": "Descripción: La sonda Europa Clipper de la NASA captó esta imagen infrarroja de la Tierra con su Sistema de Imágenes Térmicas de Europa (E-THEMIS) el 3 de diciembre de 2026, cuando la nave espacial utilizó la gravedad de nuestro planeta para modificar su trayectoria y aumentar su velocidad en su camino hacia el sistema de Júpiter.  Esta imagen está compuesta por docenas de fotogramas individuales registrados por el E-THEMIS […]",
-   "publishedAt": "2026-12-09T17:28:00Z",
    "eu": false
   }
  ]
