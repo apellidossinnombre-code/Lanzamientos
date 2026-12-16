@@ -1,6 +1,26 @@
 {
- "updatedAt": 1797321380258,
+ "updatedAt": 1797391779878,
  "news": [
+  {
+   "id": 41450,
+   "title": "Retransmisión en directo: el Falcon de SpaceX lanzará satélites de datos para la Fuerza Espacial de EE. UU.",
+   "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/01/20260116_NROL-105_F9_pad.jpeg",
+   "site": "Spaceflight Now",
+   "summary": "La misión USSF-491 es la octava misión destinada a dar soporte a la constelación troncal de la Red de Datos Espaciales (SDN) de la Fuerza Espacial de EE. UU. El despegue desde la plataforma 4E de la Base de la Fuerza Espacial de Vandenberg está previsto durante una ventana de cuatro horas que comienza a las 18:21 h PST (21:21 h EST / 02:21 UTC). ",
+   "publishedAt": "2026-12-16T00:39:49Z",
+   "eu": false
+  },
+  {
+   "id": 41443,
+   "title": "Tantos satélites y tan pocos cohetes: seis ideas para solucionar la crisis de los lanzamientos",
+   "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-2225024852-1753423348.jpg",
+   "site": "Arstechnica",
+   "summary": "A pesar del exceso de satélites, nadie está dispuesto a sustituir a SpaceX.",
+   "publishedAt": "2026-12-15T14:55:42Z",
+   "eu": false
+  },
   {
    "id": 41441,
    "title": "El vuelo inaugural del prototipo de cohete reutilizable «Callisto» se aplaza hasta 2028",
@@ -150,26 +170,6 @@
    "summary": "La Agencia Espacial Europea (ESA) ha firmado un contrato de 173 millones de euros en el marco del «European Launcher Challenge» con MaiaSpace, filial de ArianeGroup. La adjudicación se produce más de tres meses después de que la agencia anunciara los contratos con los tres competidores de la empresa. En una actualización del 10 de diciembre de su anuncio original del 27 de agosto, la ESA confirmó que había firmado el contrato con […]\nLa entrada «La ESA adjudica a MaiaSpace el contrato del Launcher Challenge meses después que a los demás» apareció primero en European Spaceflight.",
    "publishedAt": "2026-12-10T15:25:45Z",
    "eu": true
-  },
-  {
-   "id": 41139,
-   "title": "Dos años después de una experiencia que estuvo a punto de acabar con ella, Relativity Space vuelve con fuerza a la vida",
-   "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LB_-S1-Stage-Mate_00.png",
-   "site": "Arstechnica",
-   "summary": "«La capacidad de lanzamiento sigue siendo el principal obstáculo para impulsar la economía espacial mundial».",
-   "publishedAt": "2026-12-10T15:00:00Z",
-   "eu": false
-  },
-  {
-   "id": 41134,
-   "title": "Cobertura en directo: SpaceX lanzará una carga útil clasificada para la Oficina Nacional de Reconocimiento",
-   "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
-   "site": "Spaceflight Now",
-   "summary": "En la misión NROL-53, un cohete Falcon 9 de SpaceX pondrá en órbita la carga útil en una órbita retrógrada poco habitual. El despegue desde la plataforma 4E de la Base de la Fuerza Espacial de Vandenberg está previsto durante una ventana de lanzamiento que se abre a las 6:00 a. m. PST (9:00 a. m. EST / 14:00 UTC).",
-   "publishedAt": "2026-12-10T02:03:43Z",
-   "eu": false
   }
  ]
 }
