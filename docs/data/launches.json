@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797634752444,
+ "updatedAt": 1797645294243,
  "launches": [
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -87,15 +87,11 @@
    "lon": -52.786838,
    "webcasts": [
     {
-     "url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
+     "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ",
      "title": "Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace"
     },
     {
-     "url": "https://www.youtube.com/watch?v=bb47_l6WIGs",
-     "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)"
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=AD0MyjLVnMw",
+     "url": "https://www.youtube.com/watch?v=PK3ktub36WM",
      "title": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace"
     }
    ],
