@@ -1,6 +1,16 @@
 {
- "updatedAt": 1797803112026,
+ "updatedAt": 1797813968939,
  "news": [
+  {
+   "id": 41518,
+   "title": "Cobertura en directo: Arianespace lanzará el Metop-SGB1 tras un problema en los sistemas de tierra",
+   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
+   "site": "Spaceflight Now",
+   "summary": "El satélite es el segundo de un par de naves espaciales en órbita polar destinadas a supervisar los efectos meteorológicos y climáticos. El despegue desde el puerto espacial europeo de la Guayana Francesa está previsto para las 21:36 hora local (19:36 EST / 00:36 UTC). ",
+   "publishedAt": "2026-12-20T23:40:59Z",
+   "eu": true
+  },
   {
    "id": 41516,
    "title": "Cobertura en directo: SpaceX intenta la recuperación completa del cohete con el vuelo 16 del Starship",
