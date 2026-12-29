@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798480653626,
+ "updatedAt": 1798507858244,
  "launches": [
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -159,47 +159,6 @@
    ]
   },
   {
-   "id": "526b4a0f-f0c9-4a20-9066-e9fc8c79307b",
-   "name": "Ariane 62 Block 2 | PLATO",
-   "date": "2027-03-31T00:00:00Z",
-   "status": "TBD",
-   "vehicle": "Ariane 62 Block 2",
-   "provider": "Arianespace",
-   "providerCountry": "FRA",
-   "payload": "PLATO",
-   "missionType": "Astrophysics",
-   "orbit": "Sun-Earth L2",
-   "description": "Plato, acrónimo de «PLAnetary Transits and Oscillations of stars» (Tránsitos planetarios y oscilaciones estelares), es una misión de la Agencia Espacial Europea (ESA) que cuenta con 26 cámaras para estudiar exoplanetas terrestres en órbitas que llegan hasta la zona habitable de estrellas similares al Sol. Su objetivo es medir el tamaño de los exoplanetas y descubrir exolunas y anillos a su alrededor, así como caracterizar las estrellas anfitrionas de los planetas mediante el estudio de las minúsculas variaciones en la luz estelar que recibe.",
-   "pad": "Ariane Launch Area 4",
-   "location": "Guiana Space Centre, French Guiana",
-   "webcastLive": false,
-   "boosters": [],
-   "windowEnd": "2027-03-31T00:00:00Z",
-   "timeline": [],
-   "rocket": {
-    "family": "Ariane",
-    "length": null,
-    "diameter": null,
-    "reusable": false,
-    "leo": null,
-    "stages": null,
-    "total": 0,
-    "ok": 0,
-    "fail": 0
-   },
-   "lat": 5.256319,
-   "lon": -52.786838,
-   "webcasts": [],
-   "links": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
-   "vehEU": true,
-   "payEU": true,
-   "euReason": [
-    "lanzador: operador Arianespace",
-    "carga: European Space Agency"
-   ]
-  },
-  {
    "id": "c73425e7-d668-4b80-b123-39cff09b31d7",
    "name": "Ariane 62 | Galileo L16 (FOC FM29 & FM30)",
    "date": "2027-03-31T00:00:00Z",
@@ -278,6 +237,47 @@
    "payEU": false,
    "euReason": [
     "lanzador: operador Isar Aerospace"
+   ]
+  },
+  {
+   "id": "526b4a0f-f0c9-4a20-9066-e9fc8c79307b",
+   "name": "Ariane 62 Block 2 | PLATO",
+   "date": "2027-04-30T00:00:00Z",
+   "status": "TBD",
+   "vehicle": "Ariane 62 Block 2",
+   "provider": "Arianespace",
+   "providerCountry": "FRA",
+   "payload": "PLATO",
+   "missionType": "Astrophysics",
+   "orbit": "Sun-Earth L2",
+   "description": "Plato, acrónimo de «PLAnetary Transits and Oscillations of stars» (Tránsitos planetarios y oscilaciones estelares), es una misión de la Agencia Espacial Europea (ESA) que cuenta con 26 cámaras para estudiar exoplanetas terrestres en órbitas que llegan hasta la zona habitable de estrellas similares al Sol. Su objetivo es medir el tamaño de los exoplanetas y descubrir exolunas y anillos a su alrededor, así como caracterizar las estrellas anfitrionas de los planetas mediante el estudio de las minúsculas variaciones en la luz estelar que recibe.",
+   "pad": "Ariane Launch Area 4",
+   "location": "Guiana Space Centre, French Guiana",
+   "webcastLive": false,
+   "boosters": [],
+   "windowEnd": "2027-04-30T00:00:00Z",
+   "timeline": [],
+   "rocket": {
+    "family": "Ariane",
+    "length": null,
+    "diameter": null,
+    "reusable": false,
+    "leo": null,
+    "stages": null,
+    "total": 0,
+    "ok": 0,
+    "fail": 0
+   },
+   "lat": 5.256319,
+   "lon": -52.786838,
+   "webcasts": [],
+   "links": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+   "vehEU": true,
+   "payEU": true,
+   "euReason": [
+    "lanzador: operador Arianespace",
+    "carga: European Space Agency"
    ]
   },
   {
