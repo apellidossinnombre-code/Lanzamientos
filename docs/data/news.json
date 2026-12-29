@@ -1,6 +1,46 @@
 {
- "updatedAt": 1798562864279,
+ "updatedAt": 1798583255204,
  "news": [
+  {
+   "id": 41621,
+   "title": "Así sucedió: tercera salida al espacio para completar las reparaciones del sistema de refrigeración de la estación espacial",
+   "url": "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261229-in-airlock.jpg",
+   "site": "Spaceflight Now",
+   "summary": "Cobertura en directo del lanzamiento y actualizaciones continuas a cargo del equipo de Spaceflight Now. Entre una retransmisión y otra, Launch Pad Live emite en directo las 24 horas del día, los 7 días de la semana, desde Cabo Cañaveral. ",
+   "publishedAt": "2026-12-29T21:47:58Z",
+   "eu": false
+  },
+  {
+   "id": 41619,
+   "title": "El SLS para Artemis III se dirige a la plataforma de lanzamiento para realizar pruebas",
+   "url": "https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/",
+   "image": "https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/nick-wide-vab-scaled.jpg",
+   "site": "Space Scout",
+   "summary": "El conocido cohete naranja salió del Edificio de Ensamblaje de Vehículos a primera hora de la mañana del lunes y ahora se está preparando para las pruebas de repostaje que tendrán lugar a principios de enero.",
+   "publishedAt": "2026-12-29T18:21:04Z",
+   "eu": false
+  },
+  {
+   "id": 41618,
+   "title": "Retransmisión en directo: el Falcon 9 de SpaceX lanzará un satélite de datos para la Fuerza Espacial de EE. UU.",
+   "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261106-F9-File-Feature-Image.jpg",
+   "site": "Spaceflight Now",
+   "summary": "La misión USSF-494 transportará satélites que formarán parte de la constelación troncal de la Red de Datos Espaciales (SDN) de la Fuerza Espacial de EE. UU. El despegue desde la plataforma 4E de la Base de la Fuerza Espacial de Vandenberg está previsto para las 17:28 h PST (20:28 h EST / 01:28 UTC). ",
+   "publishedAt": "2026-12-29T17:56:06Z",
+   "eu": false
+  },
+  {
+   "id": 41617,
+   "title": "Avance del lanzamiento: Vega C y Falcon 9 cierran el año 2026 y dan la bienvenida al 2027",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2025/05/julia-streak-3.jpg",
+   "site": "NASASpaceflight",
+   "summary": "Los últimos días de 2026 traerán consigo un programa de lanzamientos bastante tranquilo, con solo tres lanzamientos…\nLa entrada «Avance de lanzamientos: el Vega C y el Falcon 9 cierran 2026 y dan la bienvenida a 2027» se publicó por primera vez en NASASpaceFlight.com.",
+   "publishedAt": "2026-12-29T17:03:20Z",
+   "eu": true
+  },
   {
    "id": 41615,
    "title": "Escocia alcanza un hito en el desarrollo de la instalación de lanzamiento «Spaceport 1»",
@@ -169,16 +209,6 @@
    "site": "NASA",
    "summary": "El año 2026 fue un año histórico para la NASA. Enviar astronautas a la Luna por primera vez en más de 50 años y traerlos de vuelta a casa sanos y salvos durante la misión Artemis II fue solo el principio. Este año, la NASA también anunció sus planes para construir la primera base lunar de la humanidad y puso en marcha su programa espacial de nueva generación «Nancy Grace Roman» […]",
    "publishedAt": "2026-12-22T20:29:55Z",
-   "eu": false
-  },
-  {
-   "id": 41537,
-   "title": "El Congreso ya no reafirma el Sistema de Lanzamiento Espacial",
-   "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink.jpg",
-   "site": "Arstechnica",
-   "summary": "Porque soy lo suficientemente alto, soy lo suficientemente naranja, pero, maldita sea, a los senadores ya no les caigo bien.",
-   "publishedAt": "2026-12-22T15:22:25Z",
    "eu": false
   }
  ]
