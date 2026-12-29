@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798533839728,
+ "updatedAt": 1798562864279,
  "news": [
   {
    "id": 41615,
@@ -180,16 +180,6 @@
    "summary": "Porque soy lo suficientemente alto, soy lo suficientemente naranja, pero, maldita sea, a los senadores ya no les caigo bien.",
    "publishedAt": "2026-12-22T15:22:25Z",
    "eu": false
-  },
-  {
-   "id": 41568,
-   "title": "ArianeGroup amplía sus instalaciones de Toulouse para satisfacer la creciente demanda europea de lanzamientos",
-   "url": "https://europeanspaceflight.com/arianegroup-expands-toulouse-facility-to-meet-growing-european-launch-demand/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ArianeGroup-Expands-Toulouse-Facility-to-Meet-Growing-European-Launch-Demand.webp",
-   "site": "European Spaceflight",
-   "summary": "ArianeGroup está ampliando en un 60 % su capacidad de producción de perclorato de amonio —un componente clave del propulsante sólido para cohetes— en sus instalaciones de Toulouse. Un portavoz de la empresa ha señalado que el aumento previsto en la cadencia de lanzamientos de los cohetes europeos Ariane 6 y Vega C ha sido uno de los principales motivos que han impulsado esta ampliación. En […]\nLa entrada «ArianeGroup amplía sus instalaciones de Toulouse para satisfacer la creciente demanda de lanzamientos en Europa» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-12-22T06:00:46Z",
-   "eu": true
   }
  ]
 }
